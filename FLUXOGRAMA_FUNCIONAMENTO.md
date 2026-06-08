@@ -1,0 +1,17 @@
+# Fluxograma de Funcionamento
+
+```mermaid
+flowchart LR
+  A[ATIVOS] --> P[POSICAO_ATUAL]
+  M[MOVIMENTACOES] --> P
+  D[DIVIDENDOS] --> P
+  PR[PRECOS] --> P
+  P --> K[KPI_ENGINE]
+  P --> C[CALC_DIVERSIFICACAO]
+  P --> AL[ALOCACAO]
+  K --> DE[DASHBOARD_EXECUTIVO]
+  C --> DD[DASHBOARD_DIVERSIFICACAO]
+  AL --> S[SIMULADOR_APORTES]
+  K --> F[FIRE]
+  K --> PJ[PROJECOES]
+```
